@@ -34,3 +34,6 @@ You do not need the skill to use the text: open [SKILL.md](marketing-agency-buil
 ## Good to know
 - The listed repositories were checked on 29 December 2026 by reading only. They were not run. Check them again before you use them.
 - The law part is a reminder, not legal advice.
+
+## Licence
+Free to use, change and share under the [MIT licence](LICENSE). Keep the copyright line.
